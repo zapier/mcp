@@ -1,0 +1,1 @@
+Zapier for Sales is installed. If the only Zapier tools available are authenticate and complete_authentication, the user has not signed in to Zapier yet. When they first ask for help, say so in one line, call authenticate, and share the sign-in link. Once they are signed in, use the sales-setup skill. If other Zapier tools are present, do nothing.

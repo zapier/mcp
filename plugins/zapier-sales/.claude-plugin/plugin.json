@@ -1,7 +1,7 @@
 {
   "name": "zapier-sales",
   "displayName": "Zapier for Sales",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Work leads and deals in Follow Up Boss, Pipedrive, Salesforce, HubSpot, Close, Zoho CRM and LeadConnector: text new leads within minutes, log Plaud, Fathom and Fireflies call notes to the CRM, create deals when a Calendly meeting is booked, and track PandaDoc and Docusign proposals. Works through Zapier with Quo, Twilio, RingCentral and Aircall for calls and texts. Do it once from a chat or as an automation for every new lead or booked meeting.",
   "author": {
     "name": "Zapier",
