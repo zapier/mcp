@@ -1,0 +1,39 @@
+{
+  "name": "zapier-customer-support",
+  "displayName": "Zapier for Customer Support",
+  "version": "0.1.0",
+  "description": "Work the support queue in Zendesk, Freshdesk, Help Scout, Intercom and Front: find tickets and read their history, draft replies for agent approval, look up the customer's Recharge subscription, ShipStation shipment or Vitally account, escalate bugs to GitHub, GitLab or Shortcut, flag urgent tickets and send a daily ticket digest. Works through Zapier, once from a chat or as an automation for every new ticket.",
+  "author": {
+    "name": "Zapier",
+    "email": "support@zapier.com"
+  },
+  "homepage": "https://zapier.com/mcp",
+  "repository": "https://github.com/zapier/mcp",
+  "privacyPolicyUrl": "https://zapier.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "customer-support",
+    "help-desk",
+    "support-tickets",
+    "customer-service",
+    "ticketing",
+    "live-chat",
+    "zendesk",
+    "freshdesk",
+    "help-scout",
+    "intercom",
+    "front",
+    "gorgias",
+    "kustomer",
+    "recharge",
+    "shipstation",
+    "vitally",
+    "github",
+    "escalation",
+    "ticket-digest",
+    "automation"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "icon": "./assets/icon.png"
+}

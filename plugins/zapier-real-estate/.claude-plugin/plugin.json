@@ -1,0 +1,39 @@
+{
+  "name": "zapier-real-estate",
+  "displayName": "Zapier for Real Estate",
+  "version": "0.1.0",
+  "description": "Work real estate leads and deals in Follow Up Boss, kvCORE and Lofty: find and update contacts, add notes and tasks, text new leads within minutes, rank who to call first, post new listings and open a Dotloop loop when a deal goes under contract. Works through Zapier with Brivity, Sierra Interactive, Wise Agent, BoomTown, Real Geeks, Homebot and Fello. For agents, teams and brokerages, once from a chat or as an automation.",
+  "author": {
+    "name": "Zapier",
+    "email": "support@zapier.com"
+  },
+  "homepage": "https://zapier.com/mcp",
+  "repository": "https://github.com/zapier/mcp",
+  "privacyPolicyUrl": "https://zapier.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "real-estate",
+    "realtor",
+    "real-estate-agent",
+    "brokerage",
+    "follow-up-boss",
+    "kvcore",
+    "lofty",
+    "brivity",
+    "sierra-interactive",
+    "boomtown",
+    "real-geeks",
+    "dotloop",
+    "homebot",
+    "leads",
+    "speed-to-lead",
+    "listings",
+    "open-house",
+    "transaction-management",
+    "crm",
+    "automation"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "icon": "./assets/icon.png"
+}

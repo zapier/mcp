@@ -29,7 +29,7 @@ The MCP server URL is the same across all clients: `https://mcp.zapier.com/api/v
 /plugin install mcp@zapier
 ```
 
-For job-specific skills on the same server, also install `home-services@zapier` (home service businesses) or `sales@zapier` (sales teams) from the same marketplace.
+For job-specific skills on the same server, also install `home-services@zapier` (home service businesses), `real-estate@zapier` (real estate agents and teams), `sales@zapier` (sales teams) or `customer-support@zapier` (support teams) from the same marketplace.
 
 If Anthropic's [`claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) marketplace is already added, skip the first step and run `/plugin install zapier@claude-plugins-official` instead.
 
@@ -94,6 +94,8 @@ Any `https://docs.zapier.com/<path>` page has a raw-markdown mirror — append `
 | Status / health checks | [plugins/zapier/skills/zapier-status/SKILL.md](./plugins/zapier/skills/zapier-status/SKILL.md) |
 | Home services job skills (Claude) | [plugins/zapier-home-services/](./plugins/zapier-home-services/) |
 | Sales job skills (Claude) | [plugins/zapier-sales/](./plugins/zapier-sales/) |
+| Real estate job skills (Claude) | [plugins/zapier-real-estate/](./plugins/zapier-real-estate/) |
+| Customer support job skills (Claude) | [plugins/zapier-customer-support/](./plugins/zapier-customer-support/) |
 | Claude Code plugin manifest | [plugins/zapier/.claude-plugin/plugin.json](./plugins/zapier/.claude-plugin/plugin.json) |
 | OpenAI Codex plugin manifest | [plugins/zapier/.codex-plugin/plugin.json](./plugins/zapier/.codex-plugin/plugin.json) |
 | Cursor plugin manifest | [plugins/zapier/.cursor-plugin/plugin.json](./plugins/zapier/.cursor-plugin/plugin.json) |
