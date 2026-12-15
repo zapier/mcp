@@ -30,6 +30,7 @@ This repo distributes the Zapier MCP plugin, the part that lives in your AI clie
 - **[`plugins/zapier-sales/`](./plugins/zapier-sales/)**: job skills for sales reps and teams (Follow Up Boss, Pipedrive, Salesforce, HubSpot), on the same Zapier MCP server
 - **[`plugins/zapier-real-estate/`](./plugins/zapier-real-estate/)**: job skills for real estate agents and teams (Follow Up Boss, kvCORE, Lofty, Dotloop), on the same Zapier MCP server with real estate actions ready to use
 - **[`plugins/zapier-customer-support/`](./plugins/zapier-customer-support/)**: job skills for support teams (Zendesk, Freshdesk, Help Scout, Intercom), on the same Zapier MCP server with help desk actions ready to use
+- **[`plugins/hermes/`](./plugins/hermes/)**: the package that connects [Hermes Agent](https://hermes-agent.nousresearch.com) to the same Zapier MCP server
 
 ## Getting started
 

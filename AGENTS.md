@@ -96,6 +96,7 @@ Any `https://docs.zapier.com/<path>` page has a raw-markdown mirror — append `
 | Sales job skills (Claude) | [plugins/zapier-sales/](./plugins/zapier-sales/) |
 | Real estate job skills (Claude) | [plugins/zapier-real-estate/](./plugins/zapier-real-estate/) |
 | Customer support job skills (Claude) | [plugins/zapier-customer-support/](./plugins/zapier-customer-support/) |
+| Hermes Agent plugin package | [plugins/hermes/](./plugins/hermes/) |
 | Claude Code plugin manifest | [plugins/zapier/.claude-plugin/plugin.json](./plugins/zapier/.claude-plugin/plugin.json) |
 | OpenAI Codex plugin manifest | [plugins/zapier/.codex-plugin/plugin.json](./plugins/zapier/.codex-plugin/plugin.json) |
 | Cursor plugin manifest | [plugins/zapier/.cursor-plugin/plugin.json](./plugins/zapier/.cursor-plugin/plugin.json) |

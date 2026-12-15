@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "zapier",
+  "version": "1.0.0",
+  "description": "Connects Hermes to Zapier MCP, Zapier's hosted MCP server: run actions and build automations across 10,000+ apps with natural language.",
+  "author": {
+    "name": "Zapier",
+    "url": "https://zapier.com"
+  },
+  "homepage": "https://docs.zapier.com/mcp/home",
+  "repository": "https://github.com/zapier/mcp",
+  "license": "MIT",
+  "keywords": [
+    "zapier",
+    "mcp",
+    "model-context-protocol",
+    "automation",
+    "integrations",
+    "workflow",
+    "ai-actions",
+    "no-code",
+    "productivity"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "zapier": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
