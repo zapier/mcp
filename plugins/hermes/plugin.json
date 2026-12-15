@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "zapier",
   "version": "1.0.0",
-  "description": "Connects Hermes to Zapier MCP, Zapier's hosted MCP server: run actions and build automations across 10,000+ apps with natural language.",
+  "description": "Automate workflows across 10,000+ apps. Run one-off actions or build automations with triggers.",
   "author": {
     "name": "Zapier",
     "url": "https://zapier.com"
