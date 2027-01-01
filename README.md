@@ -49,6 +49,19 @@ A few clients also install the plugin distributed from this repo, which layers a
 
 VS Code connects directly to the hosted MCP server rather than through a plugin. Use the badge above, or add `https://mcp.zapier.com/api/v1/connect` (`type: http`) manually.
 
+[Agent Foundation (a13n)](https://a13n.dev/integrations/#zapier) also connects directly to the hosted MCP server as a built-in remote preset (`https://mcp.zapier.com/api/v1/connect` with OAuth DCR):
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-zapier
+name: Zapier
+transport:
+  url: https://mcp.zapier.com/api/v1/connect
+  oauth:
+    registration: dcr
+```
+
 ## Third-party registries
 
 Zapier MCP is also listed on [Smithery](https://smithery.ai/servers/zapier) and [PulseMCP](https://www.pulsemcp.com/servers/zapier).
